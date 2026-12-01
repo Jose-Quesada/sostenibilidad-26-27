@@ -76,7 +76,8 @@ La programación se fundamenta en la siguiente normativa estatal, autonómica an
   - **Orden de 16 de junio de 2011** (Currículo de Técnico Superior en DAW en Andalucía).
 - **Decreto 327/2010, de 13 de julio** (Reglamento Orgánico de IES) y **Orden de 20 de agosto de 2010** (Organización y funcionamiento de IES).
 
-### 3.3 Normativa de Protección de Datos y Derechos Digitales
+### 3.3 Normativa de Protección de Datos, Inteligencia Artificial y Derechos Digitales
+- **Reglamento (UE) 2024/1689 (EU AI Act)** del Parlamento Europeo y del Consejo sobre Inteligencia Artificial (transparencia, gestión de riesgos y gobernanza algorítmica).
 - **Reglamento (UE) 2016/679 (RGPD)** del Parlamento Europeo y del Consejo.
 - **Ley Orgánica 3/2018, de 5 de diciembre (LOPDGDD)** de Protección de Datos Personales y garantía de los derechos digitales (*sustituye a la derogada LOPD 15/1999*).
 
@@ -204,7 +205,7 @@ flowchart TD
     - Crisis del modelo lineal ("extraer-fabricar-usar-tirar") en la industria electrónica. Principios de la economía circular (Fundación Ellen MacArthur) y las 9R. Modelos circulares: servitización (*Device-as-a-Service*), reacondicionamiento y derecho a reparar.
     - Análisis de Ciclo de Vida (**LCA / ACV**, ISO 14040/44) en hardware y servicios cloud (*cradle-to-grave* y *cradle-to-cradle*).
     - Ecodiseño de Hardware (desmontabilidad, uso de plásticos reciclados, eliminación de tóxicos RoHS/REACH, eficiencia Energy Star/EPEAT).
-    - Ecodiseño de Software y Servicios Cloud (**Green Coding**): Algoritmos eficientes, compresión de activos web, minimización de llamadas a APIs, diseño de interfaces con *Dark Mode* para pantallas OLED, selección de regiones cloud renovables, apagado automático de entornos de pruebas y optimización de consultas a bases de datos.
+    - Ecodiseño de Software y Servicios Cloud (**Green Coding**): Algoritmos eficientes, compresión de activos web, minimización de llamadas a APIs, diseño de interfaces con *Dark Mode* para pantallas OLED, selección de regiones cloud renovables, apagado automático de entornos de pruebas y optimización de consultas a bases de datos. Uso crítico y frugal de agentes de IA de código abierto (**OpenCode**, licencia MIT) para auditoría de eficiencia y *Green AI* (modelos locales ligeros frente a inferencia en la nube).
     - Evaluación de la huella personal y profesional del programador (teletrabajo, videoconferencias, almacenamiento en la nube).
     - Normativa ambiental aplicable: Directiva RAEE (2012/19/UE), RD 110/2015, Ley 7/2022 de residuos, Reglamento europeo de Ecodiseño (UE 2024/1781 - ESPR), Ley 3/2023 de Economía Circular de Andalucía (LECA) y Ley 8/2018 de Cambio Climático de Andalucía.
 - **Materiales de Referencia en `docs/`:**
@@ -243,7 +244,7 @@ La metodología se asienta en los siguientes pilares de innovación pedagógica:
 2. **Aprendizaje Cooperativo:** Trabajo en equipos de 2 a 3 estudiantes con reparto de roles (coordinador ASG, programador/Green Coder, analista de datos, redactor técnico).
 3. **Método del Caso:** Estudio y debate de casos reales de grandes corporaciones y startups tecnológicas recogidas en [`docs/09`](09-casos-empresas-sector-informatico.md).
 4. **Simulación Profesional (*Role-Playing*):** Defensas orales en las que los estudiantes actúan como consultores de sostenibilidad, directores de tecnología o auditores.
-5. **Uso de Herramientas Reales:** Empleo de calculadoras de emisiones de software (Green Software Foundation), simuladores de PUE y plataformas digitales (Moodle Centros / Google Classroom).
+5. **Uso de Herramientas Reales e IA Libre y Responsable:** Empleo de calculadoras de emisiones de software (Green Software Foundation), simuladores de PUE, plataformas digitales (Moodle Centros / Google Classroom) y agentes de código abierto como **OpenCode** (licencia MIT) orientados a la auditoría de *Green Coding* y la evaluación del coste energético y de privacidad (RGPD / *EU AI Act*) del uso de modelos de IA.
 
 ---
 

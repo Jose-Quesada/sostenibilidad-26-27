@@ -1,0 +1,213 @@
+// Banco de preguntas Unidad 01: Fundamentos de sostenibilidad y marcos internacionales
+// 30 preguntas, 4 opciones, 1 correcta (+100%), 3 incorrectas (-33.33333%)
+$CATEGORY: $course$/top/Sostenibilidad_T01_Fundamentos
+
+::T01-01 Definición de desarrollo sostenible (Brundtland)::Según el Informe Brundtland (ONU, 1987), ¿qué es el desarrollo sostenible? {
+  =Aquel que satisface las necesidades del presente sin comprometer la capacidad de las generaciones futuras para satisfacer las suyas. #El Informe Brundtland (1987) define el desarrollo sostenible como el equilibrio entre las necesidades presentes y las de las generaciones futuras.
+  ~%-33.33333%Aquel que busca maximizar el crecimiento económico a corto plazo sin importar el consumo de recursos naturales.
+  ~%-33.33333%Aquel que prohíbe el uso de cualquier tecnología digital para reducir a cero el consumo eléctrico.
+  ~%-33.33333%Aquel que se limita únicamente a reciclar envases plásticos y papel en las oficinas.
+}
+
+::T01-02 Título del Informe Brundtland::¿Con qué título se conoce internacionalmente al Informe Brundtland publicado en 1987? {
+  =Nuestro Futuro Común (Our Common Future). #El informe elaborado por la Comisión Mundial sobre Medio Ambiente y Desarrollo de la ONU llevó por título 'Our Common Future' (Nuestro Futuro Común).
+  ~%-33.33333%Agenda 2030 para el Desarrollo Digital.
+  ~%-33.33333%El Pacto Verde Europeo.
+  ~%-33.33333%Protocolo de Gases de Efecto Invernadero.
+}
+
+::T01-03 Concepto de límites planetarios::¿Qué representan los denominados «límites planetarios»? {
+  =Las fronteras ecológicas seguras dentro de las cuales la humanidad puede operar, reconociendo que los recursos de la Tierra son finitos. #Los límites planetarios marcan el espacio operativo seguro de la Tierra; actualmente ya se han superado 6 de los 9 límites definidos.
+  ~%-33.33333%Las fronteras políticas entre países que han firmado el Acuerdo de París.
+  ~%-33.33333%La capacidad máxima de almacenamiento de datos que admiten los centros de datos mundiales.
+  ~%-33.33333%El número máximo de satélites que pueden orbitar alrededor del planeta.
+}
+
+::T01-04 Límites planetarios superados::Según los datos trabajados en la unidad, ¿cuántos de los 9 límites planetarios se consideran ya superados? {
+  =6 de los 9 límites planetarios. #En la unidad se recoge que ya se han superado 6 de los 9 límites planetarios.
+  ~%-33.33333%Ninguno, todavía estamos lejos de superar el primero.
+  ~%-33.33333%Solo 1 de los 9 límites planetarios.
+  ~%-33.33333%Los 9 límites planetarios en su totalidad.
+}
+
+::T01-05 Diferencia entre sostenibilidad y desarrollo sostenible::¿Cuál es la principal diferencia entre «sostenibilidad» y «desarrollo sostenible»? {
+  =La sostenibilidad es el estado de equilibrio que se busca mantener en el tiempo, y el desarrollo sostenible es el proceso dinámico para alcanzarlo. #La sostenibilidad es la capacidad o estado de equilibrio del sistema, mientras que el desarrollo sostenible es el proceso planificado para lograrlo.
+  ~%-33.33333%Son términos opuestos\: la sostenibilidad es económica y el desarrollo sostenible es únicamente ecológico.
+  ~%-33.33333%La sostenibilidad solo se aplica a empresas tecnológicas y el desarrollo sostenible solo a la agricultura.
+  ~%-33.33333%No existe ninguna relación entre ambos conceptos; provienen de disciplinas totalmente distintas.
+}
+
+::T01-06 Concepto de transición ecológica::¿Qué entendemos por «transición ecológica»? {
+  =El camino planificado y regulatorio para transformar el modelo basado en combustibles fósiles hacia uno descarbonizado, circular y justo. #La transición ecológica es el proceso planificado y normativo hacia un modelo descarbonizado, circular y socialmente justo.
+  ~%-33.33333%El cambio estacional del clima entre invierno y verano.
+  ~%-33.33333%La sustitución obligatoria de todos los ordenadores de sobremesa por teléfonos móviles.
+  ~%-33.33333%La migración de una empresa desde servidores locales a cualquier proveedor en la nube.
+}
+
+::T01-07 Definición de Greenwashing::¿Qué es el «Greenwashing» (o ecolavado)? {
+  =Una práctica engañosa en la que una empresa proyecta una imagen ecológica sin realizar transformaciones reales ni auditadas. #El greenwashing consiste en usar marketing ambiental engañoso sin respaldo técnico ni cambios reales verificables.
+  ~%-33.33333%Un método industrial para limpiar placas base con agua reciclada.
+  ~%-33.33333%Una certificación oficial de la Unión Europea para centros de datos 100 % renovables.
+  ~%-33.33333%El proceso de reutilización del calor residual de los servidores para calefacción urbana.
+}
+
+::T01-08 Significado de las siglas ASG / ESG::¿Qué significan las siglas ASG (en inglés, ESG) que conforman la triple dimensión de la sostenibilidad? {
+  =Ambiental, Social y Gobernanza. #ASG corresponde a Ambiental (Environmental), Social (Social) y Gobernanza (Governance).
+  ~%-33.33333%Ahorro, Seguridad y Garantía.
+  ~%-33.33333%Automatización, Software y Gestión.
+  ~%-33.33333%Agua, Suelo y Gas.
+}
+
+::T01-09 Dimensión Ambiental (E) en el sector TIC::¿Cuál de los siguientes elementos pertenece a la dimensión Ambiental (E) en una empresa informática? {
+  =El consumo eléctrico de los centros de datos, las emisiones de CO2 y la gestión de residuos electrónicos (RAEE). #El consumo energético, la huella de carbono, la huella hídrica y los residuos RAEE forman parte del pilar Ambiental (E).
+  ~%-33.33333%El cumplimiento de la ley de protección de datos (RGPD).
+  ~%-33.33333%La prevención de sesgos discriminatorios en algoritmos de selección de personal.
+  ~%-33.33333%La existencia de un comité de ética corporativa.
+}
+
+::T01-10 Dimensión Social (S) en el sector TIC::¿Cuál de los siguientes aspectos encaja dentro de la dimensión Social (S) en el desarrollo de software? {
+  =La accesibilidad web (WCAG), la reducción de la brecha digital y la salud laboral de los equipos de desarrollo. #La dimensión Social analiza el impacto sobre personas\: accesibilidad, brecha digital, condiciones laborales en la cadena de suministro y ética de la IA.
+  ~%-33.33333%El porcentaje de energía solar contratada para las oficinas.
+  ~%-33.33333%La gestión de baterías de litio usadas al final de su vida útil.
+  ~%-33.33333%La publicación de auditorías financieras trimestrales.
+}
+
+::T01-11 Dimensión de Gobernanza (G) en el sector TIC::¿Qué evalúa principalmente la dimensión de Gobernanza (G) en una empresa tecnológica? {
+  =La transparencia, la integridad corporativa, la ciberseguridad, el cumplimiento normativo (RGPD, NIS2) y la toma de decisiones ética. #La Gobernanza (G) abarca ciberseguridad, privacidad (RGPD), transparencia en reportes (CSRD) y prevención del greenwashing.
+  ~%-33.33333%La cantidad de litros de agua evaporada para refrigerar los servidores.
+  ~%-33.33333%El diseño visual de los logotipos ecológicos de la empresa.
+  ~%-33.33333%La velocidad de transmisión de la red de fibra óptica.
+}
+
+::T01-12 Equilibrio del Triple Balance en DAW/DAM::Si una aplicación informática tiene un consumo energético casi nulo, pero filtra contraseñas de usuarios y discrimina por sesgos algorítmicos, ¿puede considerarse sostenible? {
+  =No, porque la sostenibilidad exige el equilibrio de las tres dimensiones y fallaría gravemente en Gobernanza (G) y Social (S). #La sostenibilidad es indisociable de sus tres pilares (E, S y G)\: un producto inseguro o discriminatorio nunca es sostenible.
+  ~%-33.33333%Sí, porque en informática la sostenibilidad solo depende del consumo eléctrico.
+  ~%-33.33333%Sí, siempre que los servidores funcionen con energía eólica.
+  ~%-33.33333%Sí, siempre que la aplicación sea gratuita para los usuarios.
+}
+
+::T01-13 Huella hídrica en centros de datos::¿Por qué los centros de datos y la Inteligencia Artificial tienen una elevada «huella hídrica»? {
+  =Porque consumen grandes volúmenes de agua en sistemas de refrigeración evaporativa para enfriar los servidores. #Los centros de datos de alta densidad (especialmente los de IA) evaporan millones de litros de agua para disipar el calor de los racks.
+  ~%-33.33333%Porque los microchips se fabrican únicamente con agua salada del mar.
+  ~%-33.33333%Porque las páginas web necesitan agua para transmitir datos por cable submarino.
+  ~%-33.33333%Porque los usuarios deben limpiar sus ordenadores con agua a presión.
+}
+
+::T01-14 Cumbre de la Tierra de Río (1992)::¿Qué hito importante surgió de la Cumbre de la Tierra celebrada en Río de Janeiro en 1992? {
+  =La Agenda 21 y las convenciones marco sobre Cambio Climático (CMNUCC) y Biodiversidad. #En la Cumbre de Río de 1992 nacieron la Agenda 21 y las grandes convenciones internacionales sobre cambio climático y biodiversidad.
+  ~%-33.33333%El Pacto Verde Europeo y el paquete Fit for 55.
+  ~%-33.33333%La directiva europea CSRD sobre informes corporativos.
+  ~%-33.33333%Los 17 Objetivos de Desarrollo Sostenible (Agenda 2030).
+}
+
+::T01-15 Cumbre del Milenio (2000)::¿Qué iniciativa aprobó la ONU en el año 2000 con vigencia hasta 2015, precursora de los actuales ODS? {
+  =Los 8 Objetivos de Desarrollo del Milenio (ODM). #En la Cumbre del Milenio (2000) se aprobaron los 8 ODM (2000-2015), que además incluyeron por primera vez la brecha digital.
+  ~%-33.33333%El Acuerdo de París (COP21).
+  ~%-33.33333%El Reglamento Europeo de Ecodiseño (ESPR).
+  ~%-33.33333%La Cumbre de Kunming-Montreal sobre Biodiversidad.
+}
+
+::T01-16 Cumbre Río+20 (2012)::¿Qué concepto económico se consolidó como pilar global en la Cumbre Río+20 de 2012 («El futuro que queremos»)? {
+  =La Economía Verde. #La Cumbre Río+20 (2012) estableció la Economía Verde como eje global y reconoció el papel de las TIC en la eficiencia energética.
+  ~%-33.33333%La obsolescencia programada obligatoria.
+  ~%-33.33333%La minería submarina sin restricciones.
+  ~%-33.33333%El comercio libre de residuos electrónicos.
+}
+
+::T01-17 Acuerdo de París (COP21, 2015)::¿Cuál es el objetivo principal de temperatura fijado en el Acuerdo de París (COP21) de 2015? {
+  =Limitar el calentamiento global muy por debajo de 2 °C respecto a niveles preindustriales, aspirando a no superar 1,5 °C. #El Acuerdo de París (2015) fijó el compromiso vinculante de limitar el calentamiento por debajo de 2 °C y esforzarse por no superar 1,5 °C.
+  ~%-33.33333%Limitar el calentamiento global a un máximo de 5 °C antes del año 2100.
+  ~%-33.33333%Reducir la temperatura media del planeta en 3 °C en cinco años.
+  ~%-33.33333%Mantener la temperatura de los centros de datos por debajo de 10 °C.
+}
+
+::T01-18 Pacto Verde Europeo y objetivo 2050::¿Qué gran meta climática establece el Pacto Verde Europeo (European Green Deal, 2019) para la Unión Europea? {
+  =Alcanzar la neutralidad climática en 2050, reduciendo al menos un 55 % las emisiones netas en 2030 (Fit for 55). #El Pacto Verde Europeo persigue convertir a Europa en el primer continente climáticamente neutro en 2050, con el hito intermedio de -55 % en 2030.
+  ~%-33.33333%Eliminar completamente internet en Europa antes de 2035.
+  ~%-33.33333%Reducir las emisiones únicamente en un 5 % para el año 2050.
+  ~%-33.33333%Sustituir todas las empresas tecnológicas europeas por empresas agrícolas.
+}
+
+::T01-19 Directiva europea CSRD::¿Qué impone la Directiva europea CSRD (2022/2464) a las grandes empresas, incluidas las del sector tecnológico? {
+  =La obligación legal de publicar informes de sostenibilidad auditados aplicando el principio de doble materialidad. #La CSRD supone pasar de la voluntariedad a la obligación legal de reportar indicadores ESG auditados bajo doble materialidad.
+  ~%-33.33333%La recomendación totalmente voluntaria de plantar árboles cada año.
+  ~%-33.33333%La prohibición de usar software libre en la administración pública.
+  ~%-33.33333%La obligación de fabricar todos los teléfonos móviles en color verde.
+}
+
+::T01-20 Reglamento ESPR y Directiva RAEE::Dentro del marco de la Unión Europea, ¿a qué ámbitos se refieren el Reglamento ESPR y la Directiva RAEE respectivamente? {
+  =ESPR regula el ecodiseño y derecho a reparar productos sostenibles; RAEE regula la gestión de residuos de aparatos eléctricos y electrónicos. #El Reglamento ESPR (2024/1781) establece requisitos de ecodiseño y reparabilidad, mientras que la Directiva RAEE (2012/19/UE) regula los residuos electrónicos.
+  ~%-33.33333%ESPR regula los impuestos al petróleo; RAEE regula el ancho de banda de internet.
+  ~%-33.33333%ESPR regula las contraseñas seguras; RAEE regula los derechos de autor de los videojuegos.
+  ~%-33.33333%Ambos regulan exclusivamente la agricultura ecológica y la ganadería.
+}
+
+::T01-21 Estructura de la Agenda 2030::¿Cuántos Objetivos de Desarrollo Sostenible (ODS) y metas componen la Agenda 2030 aprobada por la ONU en 2015? {
+  =17 ODS y 169 metas. #La Agenda 2030 (aprobada en septiembre de 2015 por 193 países) cuenta con 17 ODS y 169 metas bajo el lema 'No dejar a nadie atrás'.
+  ~%-33.33333%8 ODS y 20 metas.
+  ~%-33.33333%10 ODS y 50 metas.
+  ~%-33.33333%25 ODS y 100 metas.
+}
+
+::T01-22 ODS 7 en el sector TIC::¿Cómo se relaciona principalmente el ODS 7 (Energía asequible y no contaminante) con el sector informático? {
+  =Mediante el suministro de energía 100 % renovable para centros de datos, servidores cloud e infraestructuras de IA. #El ODS 7 se vincula directamente con alimentar centros de procesamiento de datos (CPD) y servicios cloud con energías limpias y renovables.
+  ~%-33.33333%Mediante la creación de campañas publicitarias en redes sociales.
+  ~%-33.33333%Mediante la prohibición del teletrabajo en las empresas de software.
+  ~%-33.33333%Mediante la eliminación de las copias de seguridad en los servidores.
+}
+
+::T01-23 ODS 12 en el sector TIC::¿Con qué reto tecnológico se vincula de forma directa el ODS 12 (Producción y consumo responsables)? {
+  =Con el diseño modular de dispositivos, la lucha contra la obsolescencia programada y la reutilización de RAEE. #El ODS 12 impulsa el ecodiseño de hardware, la lucha contra la obsolescencia programada y la gestión responsable de residuos electrónicos.
+  ~%-33.33333%Con aumentar la velocidad de los procesadores sin importar el consumo eléctrico.
+  ~%-33.33333%Con fomentar el cambio de smartphone cada seis meses.
+  ~%-33.33333%Con eliminar los estándares de accesibilidad en las páginas web.
+}
+
+::T01-24 ODS 6 y la IA generativa::¿Por qué el ODS 6 (Agua limpia y saneamiento) es cada vez más relevante para las grandes empresas tecnológicas? {
+  =Por el elevado consumo de agua potable en las torres de refrigeración de centros de datos y modelos de IA generativa. #Entrenar y operar grandes modelos de IA consume millones de litros de agua en refrigeración de CPD, lo que impacta directamente en el ODS 6.
+  ~%-33.33333%Porque los lenguajes de programación actuales requieren refrigeración doméstica por agua.
+  ~%-33.33333%Porque las empresas tecnológicas son responsables de gestionar el alcantarillado urbano.
+  ~%-33.33333%Porque los monitores modernos consumen agua para iluminar los píxeles.
+}
+
+::T01-25 ODS 16 y ODS 17 en tecnología::¿Qué papel juega el ODS 17 (Alianzas para lograr los objetivos) en el ámbito del desarrollo de software sostenible? {
+  =Fomentar estándares abiertos, consorcios de código abierto (como la Green Software Foundation) e interoperabilidad entre organizaciones. #El ODS 17 se materializa en tecnología a través de estándares abiertos, alianzas sectoriales y comunidades como la Green Software Foundation.
+  ~%-33.33333%Obligar a que cada empresa desarrolle en secreto sus propios estándares incompatibles.
+  ~%-33.33333%Eliminar la colaboración entre universidades, centros de FP y empresas.
+  ~%-33.33333%Privatizar todas las librerías de software libre existentes.
+}
+
+::T01-26 Materialidad de Impacto (Inside-Out)::Dentro del principio de Doble Materialidad de la directiva CSRD, ¿qué evalúa la «Materialidad de Impacto» (Inside-Out)? {
+  =Cómo la actividad de la empresa (servidores, software, residuos) afecta al medio ambiente y a las personas. #La Materialidad de Impacto (de dentro hacia afuera) mide los efectos reales o potenciales que la empresa causa en el planeta y la sociedad.
+  ~%-33.33333%Cómo las multas o impuestos climáticos reducen los beneficios bancarios de la empresa.
+  ~%-33.33333%Cuánto cuesta físicamente construir el edificio de la sede central.
+  ~%-33.33333%Cuántos clics recibe la página web corporativa cada mes.
+}
+
+::T01-27 Materialidad Financiera (Outside-In)::¿Qué analiza la «Materialidad Financiera» (Outside-In) en el principio de Doble Materialidad? {
+  =Cómo los factores externos (cambio climático, escasez de chips, multas regulatorias) generan riesgos u oportunidades económicas para la empresa. #La Materialidad Financiera (de fuera hacia adentro) evalúa cómo los riesgos u oportunidades ambientales y sociales afectan a las finanzas de la empresa.
+  ~%-33.33333%El número de ordenadores donados por la empresa a colegios locales.
+  ~%-33.33333%La cantidad de CO2 emitida por los ordenadores de los clientes en sus casas.
+  ~%-33.33333%El salario medio de los programadores junior del sector.
+}
+
+::T01-28 Alcance 1 (Scope 1) de emisiones::Según el GHG Protocol, ¿qué tipo de emisiones se incluyen en el Alcance 1 (Scope 1) de una empresa TIC? {
+  =Las emisiones directas procedentes de fuentes propias o controladas por la empresa, como generadores diésel de emergencia o vehículos corporativos. #El Alcance 1 agrupa las emisiones directas de fuentes propiedad o bajo control directo de la organización.
+  ~%-33.33333%Las emisiones derivadas de la electricidad comprada a la red eléctrica.
+  ~%-33.33333%Las emisiones generadas por los usuarios finales al usar una app en su móvil.
+  ~%-33.33333%Las emisiones producidas por los fabricantes asiáticos al ensamblar portátiles.
+}
+
+::T01-29 Alcance 2 (Scope 2) de emisiones::¿Qué emisiones se contabilizan en el Alcance 2 (Scope 2) de la huella de carbono? {
+  =Las emisiones indirectas derivadas de la generación de electricidad, calor o vapor comprados a la red para alimentar servidores y oficinas. #El Alcance 2 mide las emisiones indirectas asociadas al consumo de energía eléctrica o térmica adquirida de la red.
+  ~%-33.33333%Las emisiones producidas por la extracción de minerales para fabricar ordenadores.
+  ~%-33.33333%Las emisiones del transporte de mercancías realizado por empresas subcontratadas.
+  ~%-33.33333%Las emisiones de los tubos de escape de las furgonetas propias de la empresa.
+}
+
+::T01-30 Alcance 3 (Scope 3) en el sector TIC::¿Cuál de los tres alcances de emisiones (GHG Protocol) suele representar la mayor parte (70 % – 85 %) de la huella total en el sector tecnológico? {
+  =El Alcance 3, ya que engloba toda la cadena de valor (fabricación de hardware, logística, uso del software por clientes y fin de vida). #En el sector TIC, el Alcance 3 es con diferencia el mayor (70 % a 85 %), pues abarca fabricación de hardware, uso por usuarios y gestión de residuos.
+  ~%-33.33333%El Alcance 1, debido al uso diario de generadores diésel en las oficinas.
+  ~%-33.33333%El Alcance 2, porque representa el 99 % del impacto de cualquier teléfono móvil.
+  ~%-33.33333%Los tres alcances pesan siempre exactamente lo mismo (33,3 % cada uno).
+}

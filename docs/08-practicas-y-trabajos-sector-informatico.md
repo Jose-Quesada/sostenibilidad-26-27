@@ -1,7 +1,7 @@
 ---
 icon: lucide/folder-kanban
 title: "08 · Prácticas, proyectos y banco de casos TIC"
-description: "Propuesta evaluativa completa: proyectos trimestrales colaborativos T1-T3, catálogo de 10 prácticas técnicas individuales P1-P10, banco de casos y rúbricas oficiales."
+description: "Propuesta evaluativa completa: proyectos trimestrales colaborativos T1-T3, catálogo de 11 prácticas técnicas individuales P1-P11, banco de casos y rúbricas oficiales."
 modulo: "Sostenibilidad (1708)"
 unidad: 8
 ---
@@ -10,7 +10,7 @@ unidad: 8
 
 <span class="badge badge-ra">Evaluación Continua · RA1 a RA6</span>
 <span class="badge badge-tic">Proyectos T1 · T2 · T3</span>
-<span class="badge badge-software">10 Prácticas Técnicas (P1–P10)</span>
+<span class="badge badge-software">11 Prácticas Técnicas (P1–P11)</span>
 <span class="badge badge-kpi">Rúbricas Analíticas Oficiales</span>
 
 **Resultados de aprendizaje que cubre:** ==Todos los resultados de aprendizaje (RA1 a RA6)==.
@@ -24,7 +24,7 @@ unidad: 8
     <div class="stat-label">Proyectos trimestrales colaborativos</div>
   </div>
   <div class="stat-card">
-    <div class="stat-number">10 Práct.</div>
+    <div class="stat-number">11 Práct.</div>
     <div class="stat-label">Casos y prácticas individuales de aula</div>
   </div>
   <div class="stat-card">
@@ -63,7 +63,7 @@ flowchart TD
 | **Proyecto Trimestre 1 (T1)** | Diagnóstico ASG, vinculación con ODS y análisis de riesgos/oportunidades (Parejas). | **30 %** |
 | **Proyecto Trimestre 2 (T2)** | Rediseño circular y ecodiseño de un producto o servicio tecnológico (Parejas). | **30 %** |
 | **Proyecto Trimestre 3 (T3)** | Plan estratégico de sostenibilidad e informe formal bajo estándares (Parejas/Tríos). | **40 %** |
-| **Evaluación Continua (P1–P10)** | Prácticas técnicas individuales de resolución en aula o laboratorio. | Ponderable (10–20 %) |
+| **Evaluación Continua (P1–P11)** | Prácticas técnicas individuales de resolución en aula o laboratorio. | Ponderable (10–20 %) |
 
 ---
 
@@ -176,16 +176,17 @@ flowchart TD
 
 ---
 
-## 5. Catálogo de prácticas técnicas individuales (P1 a P10)
+## 5. Catálogo de prácticas técnicas individuales (P1 a P11)
 
 Prácticas diseñadas para desarrollarse en sesiones de clase de 50 minutos o como trabajo individual de laboratorio.
 
 ```mermaid
 flowchart TD
-    subgraph Calculo ["Métricas y Huella (RA5)"]
+    subgraph Calculo ["Métricas, Huella y Green Coding (RA3, RA4, RA5)"]
         P1["P1: Auditoría y Cálculo de PUE/WUE"]
         P2["P2: Calculadora de Huella de Carbono Digital"]
         P4["P4: Refactorización de Software Verde"]
+        P11["P11: Auditoría Green Coding con OpenCode (IA Libre)"]
     end
     subgraph Circular ["Economía Circular y RAEE (RA4)"]
         P3["P3: LCA Exprés de Dispositivos Móviles"]
@@ -240,6 +241,10 @@ flowchart TD
     - **Enunciado:** Simulación de un debate en clase sobre el despliegue masivo de Grandes Modelos de Lenguaje (LLMs) y centros de datos de IA.
     - **Tarea:** La mitad del aula defiende los beneficios transformadores de la IA para la sostenibilidad (optimización de redes eléctricas, predicción climática, diseño de nuevos materiales); la otra mitad expone los impactos negativos (consumo de agua para refrigeración, demanda eléctrica desorbitada y dependencia de chips de última generación). Concluir con un manifiesto conjunto de IA sostenible.
 
+!!! note "P11 · Auditoría y refactorización Green Coding con IA libre (OpenCode) (RA3.c, RA4.d, RA5.f)"
+    - **Enunciado:** Partiendo de un mini-proyecto web o script deliberadamente ineficiente (bucles con complejidad $O(n^2)$, dependencias sobrantes, imágenes sin comprimir o consultas repetidas sin caché), utilizar el agente de código abierto **OpenCode** (licencia MIT) como asistente técnico de auditoría.
+    - **Tarea:** (1) Solicitar a OpenCode mediante *prompts* precisos y acotados la detección de cuellos de botella de CPU, RAM y transferencia de red; (2) Validar manualmente las mejoras propuestas y medir la reducción de peso o complejidad resultante; (3) Evaluar la dimensión de **Green AI y privacidad**: analizar cuántos *tokens* e iteraciones ha requerido la consulta, comparar la viabilidad de usar un modelo local ligero frente a una API en la nube y verificar que no se hayan expuesto datos personales o confidenciales (RGPD / Reglamento UE 2024/1689).
+
 ---
 
 ## 6. Banco de casos de empresas del sector TIC
@@ -277,8 +282,8 @@ Aplicable de manera transversal a los tres proyectos trimestrales:
 | Resultado de Aprendizaje oficial | Criterios evaluados | Evidencias directas en las actividades |
 |---|---|---|
 | **RA1: Aspectos ASG y marcos de sostenibilidad** | a, b, c, d, e, f | Proyecto T1 · Prácticas P6, P7 y P8. |
-| **RA2: Retos ambientales y sociales en el sector** | a, b, c, d, e | Proyecto T1 · Práctica P10 (Debate IA). |
-| **RA3: Criterios en el desempeño personal/profesional** | a, b, c | Práctica P2 (Huella digital personal) · Práctica P4 (Green Coding). |
-| **RA4: Productos y servicios responsables (Circularidad)** | a, b, c, d, e, f | Proyecto T2 (Ecodiseño) · Práctica P3 (LCA). |
-| **RA5: Actividades sostenibles y normativa ambiental** | a, b, c, d, e, f, g, h, i | Proyecto T2 · Prácticas P1 (PUE), P4 (Software verde), P5 (RAEE). |
+| **RA2: Retos ambientales y sociales en el sector** | a, b, c, d, e | Proyecto T1 · Práctica P10 (Debate IA) · Práctica P11 (Green AI). |
+| **RA3: Criterios en el desempeño personal/profesional** | a, b, c | Práctica P2 (Huella digital personal) · Práctica P4 (Green Coding) · Práctica P11 (Uso frugal de IA). |
+| **RA4: Productos y servicios responsables (Circularidad)** | a, b, c, d, e, f | Proyecto T2 (Ecodiseño) · Práctica P3 (LCA) · Práctica P11 (Auditoría OpenCode). |
+| **RA5: Actividades sostenibles y normativa ambiental** | a, b, c, d, e, f, g, h, i | Proyecto T2 · Prácticas P1 (PUE), P4 (Software verde), P5 (RAEE), P11 (Optimización energética). |
 | **RA6: Plan e informe de sostenibilidad corporativo** | a, b, c, d, e | Proyecto T3 (Plan e Informe de Sostenibilidad) · Práctica P9 (KPIs). |
